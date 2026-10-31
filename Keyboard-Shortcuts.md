@@ -6,7 +6,7 @@ own tiling, so ⌃⌥ was the free seat.
 
 | DockFlip | Windows | What happens |
 |---|---|---|
-| ⌘ Tab | Alt+Tab | Flip 3D window switcher |
+| ⌘ Tab | Alt+Tab | Flip 3D (or Windows 11 grid) window switcher |
 | ⌘ ⇧ Tab | Alt+Shift+Tab | Switcher, going backwards |
 | ⌃⌥ ← | Win+← | Left half; press again to move on to the display on the left |
 | ⌃⌥ → | Win+→ | Right half; press again to move on to the display on the right |
@@ -26,16 +26,27 @@ Snap to a half first, then go up or down:
 
 Or drag the window near a corner.
 
+## Snap Assist
+
+After a snap to a half or a quarter, your other windows appear as cards in
+the space left beside it, as on Windows:
+
+| Key | Action |
+|---|---|
+| ← → ↑ ↓ | Move between the cards |
+| Return | Put the chosen window in that space |
+| Esc | Close the cards (so does a click elsewhere, or the next snap) |
+
 ## Inside the switcher
 
 | Key | Action |
 |---|---|
 | Tab / ⇧Tab | Next / previous |
-| ← → | Move through the stack |
+| ← → ↑ ↓ | Move through the stack (→ and ↓ next, ← and ↑ previous) |
 | Type letters | Filter |
 | Return | Switch |
 | Esc | Clear the filter, or cancel |
-| Release ⌘ | Switch (when not filtering) |
+| Release ⌘ | Switch (when not filtering; once ⌘ is up, Return, a click or holding ⌘ again and letting go switches) |
 
 ## Forgot one?
 
